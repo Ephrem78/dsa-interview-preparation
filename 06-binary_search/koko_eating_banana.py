@@ -207,7 +207,7 @@ Example:
 We need an integer eating speed.
 E. CHECK WHETHER THE SPEED WORKS
 --------------------------------------------------------
-if self.canFinish(piles, mid, h):
+if self.canFinish(piles, mid, h): 
 Calls another method named canFinish().
 We give it three values:
 piles = The banana piles.
